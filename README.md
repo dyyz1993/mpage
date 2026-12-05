@@ -8,6 +8,13 @@
 
 # mpage
 
+> [!IMPORTANT]
+> **本仓库已于 2026-12-05 归档**：不再维护，也不再从这里发布任何包。
+>
+> - `@dyyz1993/xcli-core`（xcli 框架）在 [`dyyz1993/xcli`](https://github.com/dyyz1993/xcli) 开发和发布，从 0.19.2 起。
+> - `create-xcli`（`npx create-xcli`）也搬到了 [`dyyz1993/xcli`](https://github.com/dyyz1993/xcli/tree/master/packages/create-xcli)。这里发到 npm 上的 `create-xcli`（到 0.3.0 为止）装不上——清单里的依赖写的是 `workspace:*`；修复版从新仓库发布。
+> - 新问题请提到 [`dyyz1993/xcli/issues`](https://github.com/dyyz1993/xcli/issues)。
+
 **插件化 CLI 框架 + 浏览器自动化引擎**，5 分钟创建你的领域 CLI 工具。
 
 ## 它能做什么？
